@@ -8,7 +8,7 @@ Amplitude
 
 Amplifier
 
-Analog <emory
+Analog Memory
 
 Bit Grinder
 
@@ -59,6 +59,8 @@ Sequencer
 Slew Limiter
 
 Stereo Mixer
+
+V8 Sequencer
 
 VCA Exponential
 
